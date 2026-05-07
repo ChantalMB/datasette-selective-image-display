@@ -1,0 +1,24 @@
+.sid-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35em;
+}
+
+.sid-image {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+.sid-url {
+    font-size: 0.75em;
+    color: #555;
+    word-break: break-all;
+    max-width: 200px;
+    text-decoration: none;
+}
+
+.sid-url:hover {
+    text-decoration: underline;
+}

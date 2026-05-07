@@ -1,0 +1,42 @@
+[project]
+name = "datasette-selective-image-display"
+version = "0.1"
+description = "A plugin for Datasette that allows users to select columns where they want image urls to render as images."
+readme = "README.md"
+authors = [{name = "Chantal M Brousseau"}]
+license = "Apache-2.0"
+classifiers=[
+    "Framework :: Datasette"
+]
+requires-python = ">=3.10"
+dependencies = [
+    "datasette"
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+
+[project.urls]
+Homepage = "https://github.com/ChantalMB/datasette-selective-image-display"
+Changelog = "https://github.com/ChantalMB/datasette-selective-image-display/releases"
+Issues = "https://github.com/ChantalMB/datasette-selective-image-display/issues"
+CI = "https://github.com/ChantalMB/datasette-selective-image-display/actions"
+
+[project.entry-points.datasette]
+selective_image_display = "datasette_selective_image_display"
+
+[tool.pytest.ini_options]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.setuptools.package-data]
+datasette_selective_image_display = ["static/*", "templates/*"]
+
